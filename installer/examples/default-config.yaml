@@ -1,0 +1,25 @@
+alerting:
+  genericSlackChannel: ""
+  slackOAuthToken: ""
+certmanager:
+  installServiceMonitors: false
+gitpod:
+  installServiceMonitors: true
+grafana:
+  install: false
+imports: {}
+namespace: monitoring-satellite
+prober:
+  install: false
+prometheus:
+  remoteWrite:
+  - url: https://example.com
+  resources: {}
+pyrra:
+  install: false
+tracing:
+  install: false
+  tempoBasicPassword: password
+  tempoBasicUser: user
+werft:
+  installServiceMonitors: false
